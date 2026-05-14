@@ -1,0 +1,15 @@
+.banner_bg {
+  background-image: url("/assets/banner.webp");
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-size: contain;
+}
+.font_primary {
+  font-family: var(--font-cormorant-garamond), sans-serif;
+}
+.bgHotPink {
+  background-color: #c2185b;
+}
+.primaryBtn:hover {
+  background-color: #9b0a44;
+}
